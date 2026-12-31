@@ -35,3 +35,4 @@ There are no tests or linter. After a build, open every route (`#/<key>` of each
 - Current prices (`formula` calls, `unit` tables), valid from 05/01/2027, apply to both Étampes and Pithiviers (confirmed by the user). The downloadable price PDFs are common to both agencies (confirmed by the user), although their visible text names Étampes only.
 - Forms send nothing (`data-mock`). The registration form asks for ID card scans, so a real version needs secure storage.
 - The page is `noindex`.
+- Every `a[download]` link is gated by the `#contact` dialog (`src/v2.js`). It is a mock: nothing is stored, and the PDF URLs stay public. Real lead capture has to be built on WordPress.
