@@ -61,7 +61,12 @@ finance=cards([('Payer en 3 fois sans frais','<p>Étalez le règlement de votre 
 
 steps='<ol class="steps">'+''.join(f'<li style="--c:var(--{c})"><h3>{a}</h3><p>{b}</p></li>' for a,b,c in [('Inscrivez-vous','Choisissez votre agence et votre formule. Nous pouvons faire votre demande de NEPH.','pink'),('Passez le code','En salle ou en ligne, avec un stage si vous voulez aller vite.','violet'),('Prenez la route','Évaluation de départ, puis leçons avec des moniteurs diplômés.','blue'),('Obtenez le permis','Nous vous accompagnons à l’examen pratique.','green')])+'</ol>'
 
-quotes=cards([('Irem D','<p>« Très bonne auto école les moniteurs sont super bien veillant et l’accueil est très chaleureux !!! J’ai obtenu mon permis de conduire grâce à eux ! »</p>'),('Lola D','<p>« Très bonne auto école, moniteur toujours à l’écoute de son élève ! Et la secrétaire fait en sorte de fixer les heures de conduite correctement selon nôtre planning ! »</p>'),('Adrien P','<p>« Très bonne écoute de la part de l’équipe, qui a su s’adapter à mes disponibilités et à mes besoins.. »</p>'),('Nolan T','<p>« Merci pour tout vous m’avez apporté beaucoup et je suis très content d’avoir appris à conduire avec de si bonnes personnes ct agréable et je vous en remercie »</p>')],'g4')
+AVIS=[('Irem D','<p>« Très bonne auto école les moniteurs sont super bien veillant et l’accueil est très chaleureux !!! J’ai obtenu mon permis de conduire grâce à eux ! »</p>'),('Lola D','<p>« Très bonne auto école, moniteur toujours à l’écoute de son élève ! Et la secrétaire fait en sorte de fixer les heures de conduite correctement selon nôtre planning ! »</p>'),('Adrien P','<p>« Très bonne écoute de la part de l’équipe, qui a su s’adapter à mes disponibilités et à mes besoins.. »</p>'),('Nolan T','<p>« Merci pour tout vous m’avez apporté beaucoup et je suis très content d’avoir appris à conduire avec de si bonnes personnes ct agréable et je vous en remercie »</p>')]
+
+def avis(hide=''):
+    cols=['pink','violet','blue','green']
+    return ''.join(f'<figure class="avis" style="--c:var(--{cols[i]})" {hide}><blockquote>{q[3:-4].strip("«» ")}</blockquote><figcaption><span aria-hidden="true">{n[0]}</span>{n}</figcaption></figure>' for i,(n,q) in enumerate(AVIS))
+quotes=f'<div class="defile" tabindex="0" aria-label="Avis des élèves"><div class="piste">{avis()}{avis("aria-hidden=true")}</div></div>'
 
 def rate(where): return f'<div class="rate"><p class="big">&ndash;&nbsp;%</p><div><h3>Taux de réussite {where}</h3><p>{TODO("taux, année et nombre de candidats")}</p><p><a href="https://autoecoles.securite-routiere.gouv.fr/">Comparer sur le site officiel de la Sécurité routière</a></p></div></div>'
 
