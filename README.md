@@ -6,4 +6,4 @@ Ouvrir `v2/index.html` dans un navigateur (télécharger le dépôt avec « Code
 - `src/` : les sources. Pour reconstruire : `cd src && npm ci && python3 site.py`
 
 Les formulaires n'envoient rien. Les zones « À compléter » attendent des éléments du client.
-Contenus et documents du client : garder ce dépôt privé.
+Contenus et documents du client. Le dépôt est public et `main` est publié avec GitHub Pages.
