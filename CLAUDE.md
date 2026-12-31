@@ -32,6 +32,6 @@ There are no tests or linter. After a build, open every route (`#/<key>` of each
 ## Content rules
 
 - Do not invent facts (prices, success rates, certificates, reviews, people). Missing items are marked with `TODO("...")`, shown as a yellow "À compléter" tag.
-- Current prices (`formula` calls, `unit` tables), valid from 05/01/2027, apply to both Étampes and Pithiviers (confirmed by the user). The downloadable PDFs carry the Étampes name only.
+- Current prices (`formula` calls, `unit` tables), valid from 05/01/2027, apply to both Étampes and Pithiviers (confirmed by the user). The downloadable price PDFs are common to both agencies (confirmed by the user), although their visible text names Étampes only.
 - Forms send nothing (`data-mock`). The registration form asks for ID card scans, so a real version needs secure storage.
 - The page is `noindex`.
