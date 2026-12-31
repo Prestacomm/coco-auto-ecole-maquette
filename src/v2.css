@@ -114,3 +114,18 @@ nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-
 .ruban li::after{content:"";width:9px;height:9px;border-radius:50%;background:#fff;margin:0 30px}
 .ruban:hover .piste{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.ruban .piste{animation:none;width:auto}.ruban ul{flex-wrap:wrap;justify-content:center;row-gap:8px}.ruban ul[aria-hidden]{display:none}}
+.sombre{color:#fff;background:radial-gradient(50% 60% at 100% 0%,#c8327f66,transparent),radial-gradient(45% 55% at 0% 100%,#1fb5ea44,transparent),#2a1238}
+.sombre .credit{margin-top:28px;font-size:14px;opacity:.85}
+.finances{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.fin{border-radius:24px;padding:30px;margin:0}.fin h3{font-size:26px;margin:0 0 8px}.fin p{margin:0}
+.grand{grid-column:span 3;color:#fff;position:relative;overflow:hidden}
+.grand::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:34px solid #ffffff1f}
+.grand.rose{background:linear-gradient(135deg,#c8327f,#6a2e84)}.grand.bleu{background:linear-gradient(135deg,#2a5c99,#2f7d65)}
+.fin .gros{font:800 clamp(72px,9vw,128px)/1 "Barlow Condensed",sans-serif;margin-bottom:22px}
+.gros small{font:600 17px Poppins,sans-serif;margin-left:12px}
+.petit{grid-column:span 2;background:#ffffff12;border:1px solid #ffffff2e;transition:transform .25s,background .25s}
+.petit:hover{transform:translateY(-6px);background:#ffffff1f}
+.petit span{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--c);margin-bottom:20px}
+.petit svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.petit a{color:inherit;display:inline-block;margin-top:12px;font-weight:600}
+@media(max-width:900px){.grand,.petit{grid-column:1/-1}}
